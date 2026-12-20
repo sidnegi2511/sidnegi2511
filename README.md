@@ -1,9 +1,9 @@
-<h1 align="center">Hi, I'm <a href="https://sidnegi2511.github.io/Initial-Website/">Siddhant Negi</a> 👋</h1>
+<h1 align="center">Hi, I'm <a href="https://portfolio-two-rho-ma6e6jnqsx.vercel.app/">Siddhant Negi</a> 👋</h1>
 <h3 align="center">Full Stack Developer · Angular + .NET</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddhant-negi-875a39168/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://sidnegi2511.github.io/Initial-Website/"><img src="https://img.shields.io/badge/Portfolio-121013?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://portfolio-two-rho-ma6e6jnqsx.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-121013?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
   <img src="https://komarev.com/ghpvc/?username=sidnegi2511&style=for-the-badge&color=0e75b6" alt="Profile views"/>
 </p>
 
